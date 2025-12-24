@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>TinelStore Contacts</title>
+</head>
+<body>
+
+    <header class="header">
+            <div class="header__logo">TinellStore</div>       
+            <nav class="header__nav">
+                <ul class="header__list">
+                    <li><a href="../home/index.html">Главная</a></li>  
+                    <li class="active"><a href="#">Контакты</a></li>                    
+                    <li><a href="../about.us/index.html">О нас</a></li>
+                    <li><a href="../Сhannels/index.html">Наши каналы</a></li>            
+                </ul>       
+            </nav>
+            <a href="#" class="btn">Купить</a>
+        </header>
+        
+    <section class="contacts animate" id="contacts">
+        <div class="container">
+            <h2 class="contacts__title">Контакты</h2>
+
+            <div class="contacts__content">
+
+                <div class="contacts__info">
+                    <h3>Свяжитесь с нами</h3>
+                    <p><strong>Email:</strong> info@tinellstore.com</p>
+                    
+                    <h3>Мы в соцсетях</h3>
+                    <ul class="contacts__social">
+                        <li><a href="#">Telegram</a></li>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">TikTok</a></li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer animate" id="contact">
+        <div class="footer__content">
+            <p class="footer__text">
+            💬 Для связи с менеджером — пишите в Telegram: 
+            <a href="https://t.me/tinellar" target="_blank">КЛИК</a>
+            </p>
+            <div class="footer__socials">
+            <a href="https://t.me/tinellar" target="_blank">
+                <img src="./img/telegram.svg" alt="Telegram">
+            </a>
+            <a href="#">
+                <img src="./img/instagram.svg" alt="Instagram">
+            </a>
+            <a href="#">
+                <img src="./img/tiktok.svg" alt="TikTok">
+            </a>
+            </div>
+            <p class="footer__copy">© 2025 TinellStore. Все права защищены.</p>
+        </div>   
+    </footer> 
+
+        <script>
+        const animatedItems = document.querySelectorAll('.animate');
+
+        function showOnScroll() {
+          const triggerBottom = window.innerHeight * 0.85;
+
+          animatedItems.forEach(item => {
+            const itemTop = item.getBoundingClientRect().top;
+            if (itemTop < triggerBottom) {
+              item.classList.add('show');
+            }
+          });
+        }
+
+        window.addEventListener('scroll', showOnScroll);
+        window.addEventListener('load', showOnScroll);
+      </script>
+
+</body>
+</html>

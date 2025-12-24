@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <title>TinelShop</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    
+    <header class="header">
+      <div class="header__logo">TinellStore</div>
+        <nav class="header__nav">   
+        <ul class="header__list">   
+            <li><a href="../home/index.html">Главная</a></li>   
+            <li><a href="../Contacts/index.html">Контакты</a></li>   
+            <li><a href="../about.us/index.html">О нас</a></li>
+            <li class="active"><a href="#">Наши каналы</a></li>
+        </ul>  
+        </nav>  
+        <a href="#" class="btn">Купить</a>
+    </header>
+
+    <section class="channels animate">
+        <div class="container">
+            <div class="channels__content">
+                <h2 class="channels__h2">Наши каналы</h2>
+                <p class="channels__p">Будь в курсе новинок и акций 🎁</p>
+                <div class="buttons">
+                    <div class="channels__btn">
+                        <a href="https://t.me/bablopavlo">Подписаться на БаблоPablo</a>
+                    </div>
+                    <div class="channels__btn">
+                        <a href="https://t.me/Pabloslavandos">Подписаться на pablo💲lavandos</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer animate" id="contact">
+        <div class="footer__content">
+            <p class="footer__text">
+            💬 Для связи с менеджером — пишите в Telegram: 
+            <a href="https://t.me/tinellar" target="_blank">КЛИК</a>
+            </p>
+            <div class="footer__socials">
+            <a href="https://t.me/tinellar" target="_blank">
+                <img src="./img/telegram.svg" alt="Telegram">
+            </a>
+            <a href="#">
+                <img src="./img/instagram.svg" alt="Instagram">
+            </a>
+            <a href="#">
+                <img src="./img/tiktok.svg" alt="TikTok">
+            </a>
+            </div>
+            <p class="footer__copy">© 2025 TinellStore. Все права защищены.</p>
+        </div> 
+  </footer>
+
+  <script>
+        const animatedItems = document.querySelectorAll('.animate');
+
+        function showOnScroll() {
+          const triggerBottom = window.innerHeight * 0.85;
+
+          animatedItems.forEach(item => {
+            const itemTop = item.getBoundingClientRect().top;
+            if (itemTop < triggerBottom) {
+              item.classList.add('show');
+            }
+          });
+        }
+
+        window.addEventListener('scroll', showOnScroll);
+        window.addEventListener('load', showOnScroll);
+      </script>
+
+</body>
+</html>

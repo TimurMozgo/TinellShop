@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <title>TinelStore</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+        <header class="header">
+            <div class="header__logo">TinellStore</div>     
+            <nav class="header__nav">     
+            <ul class="header__list">     
+                <li><a href="../home/index.html">Главная</a></li>      
+                <li><a href="../Contacts/index.html">Контакты</a></li>               
+                <li class="active"><a href="#">О нас</a></li>
+                <li><a href="../Сhannels/index.html">Наши каналы</a></li>          
+            </ul>     
+            </nav>  
+            <a href="#" class="btn">Купить</a>
+        </header>
+
+        <section class="first animate" id="first">
+            <div class="first__container">
+                <div class="first__content">
+                <h2>О нас</h2>
+                <p>
+                    Мы — <strong>TinellStore</strong>, онлайн-магазин <b>Телеграм-подарков</b>.
+                    Начали мы совсем недавно , но обещаем вам что вы будете рады после покупки Телеграм-подарков !  
+                    Наша миссия — дарить радость мгновенно. В один клик вы можете порадовать друзей и близких 
+                    эксклюзивными цифровыми подарками прямо в Telegram.
+                </p>
+
+                <div class="first__stats">
+                    <div class="stat">
+                        <h3>1000+</h3>
+                        <p>Отправленных подарков</p>
+                    </div>
+
+                    <div class="stat">
+                        <h3>500+</h3>
+                        <p>Довольных клиентов</p>
+                    </div>
+                    <div class="stat">
+                        <h3>24/7</h3>
+                        <p>Поддержка всегда рядом</p>
+                    </div>                  
+                </div>
+                </div>
+
+                <div class="first__image">
+                <img src="./img/Cozy Galaxy.png" alt="Telegram Gift">
+                </div>
+            </div>
+        </section>
+
+    <footer class="footer animate" id="contact">
+        <div class="footer__content">
+            <p class="footer__text">
+            💬 Для связи с менеджером — пишите в Telegram: 
+            <a href="https://t.me/tinellar" target="_blank">КЛИК</a>
+            </p>
+            <div class="footer__socials">
+
+            <a href="https://t.me/bablopavlo" target="_blank">
+                <img src="./img/telegram.svg" alt="Telegram">
+            </a>
+            <a href="#">
+                <img src="./img/instagram.svg" alt="Instagram">
+            </a>
+            <a href="#">
+                <img src="./img/tiktok.svg" alt="TikTok">
+            </a>
+            </div>
+            <p class="footer__copy">© 2025 TinellStore. Все права защищены.</p>
+        </div>
+    </footer>   
+
+    <script>
+        const animatedItems = document.querySelectorAll('.animate');
+
+        function showOnScroll() {
+          const triggerBottom = window.innerHeight * 0.85;
+
+          animatedItems.forEach(item => {
+            const itemTop = item.getBoundingClientRect().top;
+            if (itemTop < triggerBottom) {
+              item.classList.add('show');
+            }
+          });
+        }
+
+        window.addEventListener('scroll', showOnScroll);
+        window.addEventListener('load', showOnScroll);
+      </script>
+
+</body>
+</html>
