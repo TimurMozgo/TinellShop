@@ -479,6 +479,65 @@ html, body {
   transform: translateY(0);
 }
 
+/* first */
+
+.first {
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #1044c9, #1d2671);
+  color: #fff;
+  text-align: left;
+}
+
+.first__container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  max-width: 1100px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+.first__content {
+  flex: 1 1 500px;
+}
+
+.first__content h2 {
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+}
+
+.first__content p {
+  font-size: 17px;
+  max-width: 550px;
+  margin-bottom: 30px;
+}
+
+.first__stats {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.stat h3 {
+  font-size: 1.8rem;
+  margin-bottom: 5px;
+  color: #ffda47;
+}
+
+.stat p {
+  font-size: 0.95rem;
+}
+
+.first__image {
+  flex: 1 1 400px;
+  text-align: center;
+}
+
+.first__image img {
+  max-width: 100%;
+}
+
 @media (max-width: 768px) {
 
     .header {
@@ -651,4 +710,180 @@ html, body {
     font-size: 11px;
     }
     
+}
+
+/* Contacts */
+
+@media (max-width: 768px) {
+
+    .contacts {
+        padding: 40px 15px;
+    }
+
+    .contacts__title {
+        font-size: 26px;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    .contacts__content {
+        display: flex;
+        justify-content: center;
+    }
+
+    .contacts__info {
+        width: 100%;
+        max-width: 400px;
+        text-align: center;
+    }
+
+    .contacts__info h3 {
+        font-size: 20px;
+        margin: 25px 0 10px;
+    }
+
+    .contacts__info p {
+        font-size: 15px;
+        margin-bottom: 10px;
+    }
+
+    .contacts__info a {
+        display: inline-block;
+        margin: 10px 0 20px;
+        font-size: 18px;
+        color: #ffffff;
+        text-decoration: none;
+        font-weight: 700;
+    }
+
+    .contacts__social {
+        list-style: none;
+        padding: 0;
+        margin-top: 15px;
+
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        align-items: center;
+    }
+
+    .contacts__social li a {
+        font-size: 16px;
+        text-decoration: none;
+        color: inherit;
+        padding: 10px 20px;
+        border-radius: 8px;
+        background: rgba(255, 255, 255, 0.05);
+        color: #fff;
+        width: 100%;
+        max-width: 220px;
+        text-align: center;
+    }
+
+}
+
+/* about.us */
+
+@media (max-width: 768px) {
+    .first {
+        padding: 40px 15px;
+    }
+
+    .first__container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .first__image {
+        display: none;
+    }
+
+    .first__content {
+        width: 100%;
+    }
+
+    .first__content h2 {
+        font-size: 26px;
+        margin-bottom: 15px;
+    }
+
+    .first__content p {
+        font-size: 15px;
+        line-height: 1.6;
+        margin-bottom: 30px;
+    }
+
+    .first__stats {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .stat h3 {
+        font-size: 24px;
+    }
+
+    .stat p {
+        font-size: 14px;
+        opacity: 0.9;
+    }
+}
+
+/* Channels */
+
+@media (max-width: 768px) {
+
+    .channels {
+        padding: 40px 15px;
+    }
+
+    .channels__content {
+        text-align: center;
+    }
+
+    .channels__h2 {
+        font-size: 40px;
+        margin-bottom: 10px;
+    }
+
+    .channels__p {
+        font-size: 25px;
+        margin-bottom: 25px;
+        opacity: 0.9;
+    }
+
+    .buttons {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        align-items: center;
+    }
+
+    .channels__btn {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .channels__btn a {
+        display: block;
+        width: 100%;
+        padding: 14px 20px;
+
+        text-align: center;
+        font-size: 15px;
+        font-weight: 600;
+
+        color: #ffffff;
+        text-decoration: none;
+
+        border-radius: 10px;
+        background: linear-gradient(135deg, #0088cc, #00aaff);
+    }
+
+    .channels__btn a:active {
+        transform: scale(0.97);
+    }
+
 }
